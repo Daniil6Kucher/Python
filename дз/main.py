@@ -29,8 +29,8 @@ def check_winner(symbol):
     return False
 
 def computer_move():
-    # 1. Попытка выиграть
-    # 2. Блокировка игрока
+    
+    
     for symbol in ["O", "X"]:
         for i in range(3):
             for j in range(3):
@@ -43,12 +43,12 @@ def computer_move():
 
                     board[i][j] = " "
 
-    # 3. Выбор центра
+    
     if board[1][1] == " ":
         board[1][1] = "O"
         return
 
-    # 4. Случайный свободный ход
+    
     empty = []
 
     for i in range(3):
