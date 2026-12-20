@@ -1,6 +1,5 @@
 import math
 
-# 1. Куб числа
 cube = lambda x: x ** 3
 print("1. Куб числа 3:", cube(3))  
 
